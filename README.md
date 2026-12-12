@@ -2,6 +2,7 @@
 
 A high-precision, full-stack blogging application built with the **MERN Stack**. This project demonstrates complete **CRUD functionality**, seamless API integration, and a modern, responsive UI designed for technical content creators.
 
+
 ![GitHub repo size](https://img.shields.io/github/repo-size/AdityaSadewale/Blog-Website-using-CRUD-)
 ![GitHub language count](https://img.shields.io/github/languages/count/AdityaSadewale/Blog-Website-using-CRUD-)
 ![License](https://img.shields.io/github/license/AdityaSadewale/Blog-Website-using-CRUD-)
